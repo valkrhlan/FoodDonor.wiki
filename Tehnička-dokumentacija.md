@@ -6,6 +6,7 @@ Tablica fizicka i pravna su dvije potkategorije korisnika. Tablica fizicka preds
 Tablica paket ima prema tablici stavka vezu n-n te se za prikaz svih stavki hrane u paketu koristi pomoćna tablica _stavka_paketa_.
 
 ![ERA model](http://i.imgur.com/VM8kQIN.png)
+
 Slika 1. ERA model baze podataka
 
 #2. Web servis
@@ -48,6 +49,15 @@ message|„ Uspješna registracija“|tekst greški|
 data|Niz reg = „OK“ |Niz kojem je reg= „error“
 Tablica 4. Struktura odgovora pri metodi za registraciju
 
-# 3. Dijagram klasa
+# 3. Struktura aplikacije
 
-![Slika 1. Dijagram klasa za pripadni dio aplikacije](http://i.imgur.com/cNmCml3.jpg)
+
+Aplikacija koristi dva modula - app i webservice, za svoj rad. App i webservice moduli povezani su klasama paketa loaders koji se nalazi unutar modula app. Klase koje su u modulu app ali nisu dio paketa loaders su android aktivnosti (zasebni zasloni sa svojim funkcionalnostima):
+-	MainActivity : Aktivnost u kojoj je implementirana prijava na aplikaciju, te poveznica (preko pomoćnog prozora s pitanjem) na aktivnosti koje implementiraju registraciju.
+-	RegistracijaFizickiKorisnik :  Aktivnost u kojoj je implementirana registracija fizičkog korisnika. Uspješnom registracijom, ili odabirom na odustani, korisnik se vraća na MainActivity aktivnost.
+-	RegistracijaPravniKorisnik :  Aktivnost u kojoj je implementirana registracija fizičkog korisnika. Uspješnom registracijom, ili odabirom na odustani, korisnik se vraća na MainActivity aktivnost.
+-	PopisPaketa : Aktivnost u kojoj je trenutno implementirana traka izbornika sa gumbom „Odjava“ (vraćanje na MainActivity). U ovu aktivnost korisnik stupa tek nakon uspješne prijave.
+Svaka klasa od gore navedenih aktivnosti implementira WsDataLoaderListener sučelje, te stvara WsDataLoader objekt, koji stvara objekt klase FdWebServiceCaller iz modula webservice, te implementira sučelje FdWebServiceHandler. Stvaranje FdWebServiceCaller objekta, omogućit će slanje upisanih podataka „sa zaslona“ uz odgovarajuću metodu koja će definirati API poziv prema web servisu. Upit API-ju definiran je u sučelju  FdWebService, dok je odgovor API-ja smješten u FdWebServiceResponse.
+
+![Dijagram klasa za pripadni dio aplikacije](http://i.imgur.com/cNmCml3.jpg)
+Slika 2. Dijagram klasa implementiranog koda aplikacije
