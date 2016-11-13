@@ -133,7 +133,7 @@ Dnevni sastanak 11.11.2016. u 19:30
      - Što ću raditi danas? Popraviti problem na web servisu s kojim se kolega Čoklica susreće.
      - Imam li kakvih problema? Ne.
 
-### 5.2.2. Burndown char
+### 5.2.2. Burndown chart
 
 
 Burndown chart za prvi sprint ne pokazuje relevantne podatke. Problem je nastao nakon migracije sa QuickScruma na ScrumDo. Razlozi za migraciju su bili višestruki, no njabitniji razlog su buggovi koji su se pojavili na projektu te nije bilo moguće uređivati zadatke i mijenjati im statuse("To Do", "Doing" i "Done"). Prilikom migracije na ScrumDo nismo obraćali pozornost na izvještaje i nakon unosa svih vrijednosti primijetili smo da ScrumDo za datum izrade ne uzima stvarni datum izrade (onaj koji smo za starije zatake naknadno uzeli),nego datum kada je vrijeme zabilježeno. Zbog tog problema cijeli sprint se prema izvješću odvijao od 11. do 13. studenog. Točan raspored aktivnosti prema datumu itrajanju nalazi se u tablici [link na tablicu s vremenskim rasporedom](https://docs.google.com/spreadsheets/d/17aViB1Ne0k_Nios3pNKYNc5XXAKvWxt4e5MyZV3JxbI/edit?usp=sharing)
