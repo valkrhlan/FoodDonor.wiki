@@ -133,9 +133,31 @@ Dnevni sastanak 11.11.2016. u 19:30
      - Što ću raditi danas? Popraviti problem na web servisu s kojim se kolega Čoklica susreće.
      - Imam li kakvih problema? Ne.
 
-### 5.2.2.
+### 5.2.2. Burndown char
+
+
+Burndown chart za prvi sprint ne pokazuje relevantne podatke. Problem je nastao nakon migracije sa QuickScruma na ScrumDo. Razlozi za migraciju su bili višestruki, no njabitniji razlog su buggovi koji su se pojavili na projektu te nije bilo moguće uređivati zadatke i mijenjati im statuse("To Do", "Doing" i "Done"). Prilikom migracije na ScrumDo nismo obraćali pozornost na izvještaje i nakon unosa svih vrijednosti primijetili smo da ScrumDo za datum izrade ne uzima stvarni datum izrade (onaj koji smo za starije zatake naknadno uzeli),nego datum kada je vrijeme zabilježeno. Zbog tog problema cijeli sprint se prema izvješću odvijao od 11. do 13. studenog. Točan raspored aktivnosti prema datumu itrajanju nalazi se u tablici [link na tablicu s vremenskim rasporedom](https://docs.google.com/spreadsheets/d/17aViB1Ne0k_Nios3pNKYNc5XXAKvWxt4e5MyZV3JxbI/edit?usp=sharing)
+
+![Burndown chart](http://i.imgur.com/Qdsrg7l.png) 
+Slika 3. Burndown chart
+
+### 5.2.3. Sprint Retrospecitve
+
+
+ Na kraju svakog sprinta odlučili smo odgovoriti na sljedeća pitanja: „Što je bilo dobro u zadnjem Sprintu“, „Što nije bilo dobro u zadnjem sprintu?“ i „Što učiniti da bi radili bolje?“. Odgovori bi nam trebali pomoći u daljnjem poboljšavanju i boljem planiranju izvođenja sprinta. 
+
+„Što je bilo dobro u zadnjem Sprintu?“ Dobro je bilo ispunjavanje zadataka, svaki član je odradio zadatke koji su mu bili namijenjeni u za to predviđenom rasponu.
+
+„Što nije bilo dobro u zadnjem sprintu?“ Loše smo procijenili vrijeme potrebno za izvođenje pojedinih korisničkih priča (zadataka) u sprintu. Vrijeme za izradu nije bilo dobro planirano jer je previše posla ostalo za nekoliko dana pred kraj sprinta. Napomena: važno je uzeti u obzir da je trajanje ovog sprinta velikom većinom obuhvaća prvo kolokvijsko razdoblje pa su sudionici tima gotovo cijelo vrijeme zauzeti učenjem. Puno vremena je otišlo na prepravljanje i doradu web servisa zbog određenog vremenskog razmaka između izrade pripadnih metoda i njihove konkretne implementacije u aplikaciji.
+
+„Što učiniti da bi radili bolje?“ Potrebno je bolje isplanirati vrijeme i podjelu zadataka. Potrebno je uvesti paralelu izradom web servisa i aplikacije bi se olakšalo testiranje i smanjilo vrijeme za uklanjanje naknadnih nedostataka u aplikaciji.
+
 
 
 ## 5.3. Sprint 2
+
+### 5.3.1. Sprint planning
+
+
 
 
