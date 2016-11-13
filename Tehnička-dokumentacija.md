@@ -47,3 +47,7 @@ nbResults| 0 | 0
 message|„ Uspješna registracija“|tekst greški|
 data|Niz reg = „OK“ |Niz kojem je reg= „error“
 Tablica 4. Struktura odgovora pri metodi za registraciju
+
+# 3. Dijagram klasa
+
+![Slika 1. Dijagram klasa za pripadni dio aplikacije](http://i.imgur.com/cNmCml3.jpg)
