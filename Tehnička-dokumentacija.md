@@ -45,6 +45,10 @@ Korisničke priče volontera:
 
 # SCRUM
 
+## SPRINT BACKLOG
+
+
+Procjena napora za sprint backlog određuje se prema utrošenom broju sati za izvedbu pojedine korisničke priče. U tablici _1. Scrum backlog_ se nalazi popiš svih korisničkih priča sa prvobitnom procjenom napora i prioritetom. U tablici se nalazi i nova procjena vremena nakon sprinta. U novoj procjeni su prva četiri retka bila u sprintu te je procjena napravljena na temelju ukupnog vremena izrade, a ostatak je napravljen prema očekivanom trajanju.
  USER STORY | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
 ---|---|---|---
 Kao korisnik želim da se svi podatci spremaju u bazu podataka | 1| 1 | 3 
