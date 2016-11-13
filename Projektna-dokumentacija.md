@@ -84,3 +84,21 @@ Kao potrebiti korisnik želim modularnu implementaciju slanja push obavijesti do
 Kao donor želim da se modularno implementira i slanje push notifikacija volonterima i potrebitim korisnicima prilikom doniranja novog paketa |15|25  
   
 ## 5.2. Sprint 1
+
+
+Prvi sprint je trajao dana(27.10.2016. - 13.11.2016). Korisničke priče i zadatci koje je za potrebnu korisničku priču trebalo realizirati vidljivi su na slici 2. Cilj prvog sprinta je bila izrada osnovnih elemenata potrebnih u daljnjem radu aplikacije. Ti osnovni elementi poput izrade sučelja prema web servisu, izrada baze podataka, pronalazak domene i hostinga olakšati će nam izradu budućih  kompleksnih zadataka.
+
+![Sprint 1.](http://i.imgur.com/IiK7yAJ.png)
+
+Slika 2. Usporedba predviđenih i stvarnih napora pri provedbi prve iteracije, tj. prvog sprinta.
+
+
+### 5.2.1, Daily Sprint Meeting
+
+
+### 5.2.2.
+
+
+## 5.3. Sprint 2
+
+
