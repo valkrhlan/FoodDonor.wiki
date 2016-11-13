@@ -1,13 +1,47 @@
 Tehnička dokumentacija
 
-# Ideja
+#1. Ideja
 
 Ideja za aplikaciju FoodDonor je nastala u sklopu projekta na kolegiju Upravljanje informatičkim uslugama. Želimo napraviti aplikaciju koja povezuje različite trgovačke lance, menze te ostale uslužne objekte koji imaju višak hrane sa različitim humanitarnim udrugama, pučkim kuhinjama i sličnim organizacijama kojima je hrana prijeko potrebna. Cilj nam je napraviti aplikaciju koja će iskoristiti novi zakon o ukidanju poreza na doniranu hranu kako bi smanjili količinu hrane koja se svakodnevno baca zbog različiti viškova ili je pred istekom roka trajanja, a posjeduje se u prevelikim količinama koje se neće prodati. Uz donore koji imaju višak hrane i „potrebite“ korisnike kojima su potrebne namirnice ova aplikacija pretpostavlja postojanje i treće strane – volontera. Volonter predstavlja posrednika koji prema potrebi preuzima pakete kod donora i prevozi ih potrebitima. 
 
-# Funkcionalnosti aplikacije
+#2. Funkcionalnosti aplikacije
 U sklopu aplikacije postoji nekoliko funkcionalnosti koje želimo implementirati:
 -	Registracija korisnika i prijava korisnika: Prilikom registracije korisnik unosi svoje ime, prezime, email adresu, kontakt broj, adresa prebivališta, te tip korisnika.
 -	Donaciju hrane: Ako je korisnik prijavljen kao donor, unosi vrstu, stanje hrane i kome donira tu hranu. Aplikacija nudi odabir vrste hrane i korisnika preko izbornika.
 -	Lista donacija koje (ni)su u tijeku slanja: Svi korisnici mogu vidjeti ovu listu, no pristup i dodatne opcije razlikuju ovaj modul između svake vrste korisnika. Donor nema mogućnost izravne izmjene nad listom donacija, on ju zapravo mijenja unosom donacija preko obrazaca za donaciju hrane. Lista prikazuje samo one pošiljke koje su oni kao donor poslali korisnicima, uz mogućnost ponovnog pregleda popunjenog obrasca. Korisnik (ovdje se misli na stranku koja prima donacije) uz to što vidi listu, može poslati „signal hitnosti“. Tako se donorima daje na znanje da je korisniku hitno potrebna hrana. Takvi korisnici u svojoj listi vide samo one pošiljke hrane koje su namijenjene njima (uz pošiljku piše i ime donora). Volonteri, te ostali prijevoznici hrane, listu svih donacija izravno mijenjaju. Oni vide sve donacije (uz informacije o lokaciji donora i korisnika – primatelja) koje nisu u tijeku slanja. Za svaku stavku generira se posebni GPS prozor na kojem se može vidjeti put od donora do korisnika. Žele li prenijeti donaciju hrane, dotičnu stavku „označe“ preko okvira za izbor
 -	Povratne informacije na temelju provjere količine pristigle i  poslane hrane. Korisnik po završetku isporuke „označuje“ donaciju dostavljenom, te obrascu  napiše jesu li podaci u pošiljci hrane (pisane od strane donora) vjerodostojni.
 -	Obavještavanje korisnika o promjenama na sustavu. Implementacija ima dva modularne izvedbe. Prva podrazumijeva slanje push notifikacija donorima nakon što netko objavi da hitno treba hranu, a notifikacije se šalju volonterima i potrebitim korisnicima kada netko od donora ponudi paket. Druga implementacija će omogućiti  istu funkcionalnosti, samo će u ovom slučaju biti implementirana pomoću mobilnog servisa koji se svakih nekoliko minuta spaja na server i traži novost, te prikazuje obavijest korisnicima.
+
+# KORISNIČKE PRIČE
+
+
+Kako u razvoju naše aplikacije koristimo Scrum, odlučili smo funkcionalnosti detaljizirati na temelju korisničkih priča. U aplikaciji postoje tri tipa korisnika, a neki od dijelova su apstraktni za sve korisnike, odlučili smo korisničke priče podijeliti u 4 dijela. Dijelovi se redom nazivaju: Korisnik, Donor, Potrebiti i Volonter, pri čemu Korisnik označava apstrakciju ostala tri tipa.
+Prvo ćemo krenuti od naviše razine apstrakcije - Korisnika tj. zahtjeva koji se moraju ispuniti za sva tri tipa:
+-	Želim da se svi podatci pohranjuju u bazu podataka.
+-	Kao korisniku želim da mi se omogući registracija korisničkog računa.
+-	Kao korisniku želim da mi se omogući prijava u aplikaciju
+-	Kao korisniku želim da mi se omogući odjava iz aplikacije.
+
+Korisničke priče donora:
+-	Kao donoru želim da mi se omogući kreiranje novog paketa sa stavkama.
+-	Kao donor želim da mi se omogući i pregled stavki (detalja) pojedinog paketa.
+-	Kao donor želim da mi se omogući bilježenje preuzimanja paketa od strane volontera
+-	Kao donor želim slanje obavijesti volonterima i potrebitim korisnicima o doniranju novog paketa. Funkcionalnost je potrebno implementirati modularno preko dvije implementacije, prva se odnosi na slanje push obavijesti nakon donacije, a druga je periodična provjera novosti na web servisu i obavještavanje korisnika o novim donacijama.
+Korisničke priče potrebitog korisnika.
+-	Kao potrebiti korisnik želim vidjeti sve raspoložive pakete za preuzimanje.
+-	Kao potrebiti korisnik želim vidjeti detalje pojedinog paketa za preuzimanje.
+-	Kao potrebiti korisnik želim da mi se omogući odabir vlastitog prijevoza hrane ukoliko mi nije potrebna dostava od strane volontera.
+-	Kao potrebiti korisnik želim da mi se omogući slanje hitnog signala.
+-	Kao potrebiti korisnik želim da mi se omogući potvrđivanje dospijeća paketa.
+-	Kao potrebiti korisnik želim pregled odabranih  paketa.
+-	Želim da mi se implementira obavještavanje donora o slanju hitnog signala pomoću push notifikacija i novostima koje se periodički dohvaćaju s web servisa. (obavezna modularna implementacija oba načina)
+
+Korisničke priče volontera:
+-	Kao volonter želim da mi se omogući pregled raspoloživih paketa za preuzimanja.
+-	Kao volonter želim da mi se omogući pregled preuzetih paketa.
+-	Kao volonter želim prikaz paketa sortirati prema mjestu.
+-	Kao volonter želim da mi se omogući pregled rute od mjesta preuzimanja do mjesta predaje paketa na mapi.
+-	Kao volonter želim imati mogućnost pregleda detalja o pojedinom paketu.
+
+# SCRUM
+
