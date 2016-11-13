@@ -86,7 +86,7 @@ Kao donor želim da se modularno implementira i slanje push notifikacija volonte
 ## 5.2. Sprint 1
 
 
-Prvi sprint je trajao dana(27.10.2016. - 13.11.2016). Korisničke priče i zadatci koje je za potrebnu korisničku priču trebalo realizirati vidljivi su na slici 2. Cilj prvog sprinta je bila izrada osnovnih elemenata potrebnih u daljnjem radu aplikacije. Ti osnovni elementi poput izrade sučelja prema web servisu, izrada baze podataka, pronalazak domene i hostinga olakšati će nam izradu budućih  kompleksnih zadataka.
+Prvi sprint je trajao 18 dana(26.10.2016. - 13.11.2016). Korisničke priče i zadatci koje je za potrebnu korisničku priču trebalo realizirati vidljivi su na slici 2. Cilj prvog sprinta je bila izrada osnovnih elemenata potrebnih u daljnjem radu aplikacije. Ti osnovni elementi poput izrade sučelja prema web servisu, izrada baze podataka, pronalazak domene i hostinga olakšati će nam izradu budućih  kompleksnih zadataka.
 
 ![Sprint 1.](http://i.imgur.com/IiK7yAJ.png)
 
@@ -95,6 +95,43 @@ Slika 2. Usporedba predviđenih i stvarnih napora pri provedbi prve iteracije, t
 
 ### 5.2.1, Daily Sprint Meeting
 
+
+Kako uz ovaj kolegij imamo i druge obaveze, odlučili smo umjesto svakodnevnih sprint sastanaka uvesti sastanke svakih 7 dana, pri čemu se sastanci odvijaju pretežito u popodnevnim terminima nakon povratka sa predavanja. Na svakom od sastanka svaki član tima je odgovorio na ova tri pitanja: „Što sam radio jučer?“, „Što ću raditi danas?“ i „Imam li kakvih problema?“. 
+
+Dnevni sastanak 04.11.2016 u 18:00.
+
+    Aleksandar Trajkov
+    - Što sam radio jučer? Napravio sam model baze podataka.
+    - Što ću raditi danas? Do sljedećeg sastanka istražit ću metode i načine za validaciju korisničkog unosa.
+    - Imam li kakvih problema? Ne.
+
+    Matija Čoklica
+    - Što sam radio jučer? Učim kako povezivati aplikaciju sa web servisom
+    - Što ću raditi danas? Do sljedećeg sastanka napravit ću kostur za komunikaciju između web servisa i aplikacije.
+    - Imam li kakvih problema? Ne.
+
+    Valentina Krhlanko
+    - Što sam radio jučer? Implementirana je metode za dohvaćanje svih gradova iz baze
+    - Što ću raditi danas? Do sljedećeg sastanka napravit ću metode za prijavu i registraciju.
+    - Imam li kakvih problema? Da. Zbog preusmjeravanja ne funkcionira dohvaćanje parametara preko POST-a.
+
+
+Dnevni sastanak 11.11.2016. u 19:30
+
+      Aleksandar Trajkov
+     - Što sam radio jučer? Istražio sam načine za validaciju, no nisam ih stigao implementirati.
+     - Što ću raditi danas? Do sljedećeg sastanka implementirati ću validaciju prijave i doraditi ću registraciju.
+     - Imam li kakvih problema? Ne.
+
+      Matija Čoklica
+     - Što sam radio jučer? Implementirao sam osnovne klase,sučelja, događaje i rukovatelje događaja za povezivanje aplikacije i web servisa. Započeo sam sa realizacijom funkcionalnosti prijave.
+     - Što ću raditi danas? Do sljedećeg sastanka,j. do kraj sprinta dovršiti ću prijavu. 
+     - Imam li kakvih problema? Da, odgovor koji vraća web servis za atribut date nije tipa string.
+
+       Valentina Krhlanko
+     - Što sam radila jučer? Implementirala sam metode za prijavu, registraciju volontera i registraciju ostalih korisnika pomoću web servisa
+     - Što ću raditi danas? Popraviti problem na web servisu s kojim se kolega Čoklica susreće.
+     - Imam li kakvih problema? Ne.
 
 ### 5.2.2.
 
