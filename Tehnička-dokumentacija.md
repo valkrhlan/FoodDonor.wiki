@@ -51,12 +51,21 @@ Kao korisnik želim da se svi podatci spremaju u bazu podataka | 1| 1 | 3
 Kao korisnik želim da mi se omogući prijava ||2|7                         
 Kao korisnik želim da mi se omogući registracija ||3|3                               
 Kao korisnik želim da mi se omogući odjava |||  
-Kao donoru želim da mi se omogući kreiranje novog paketa sa stavkama ||| 
+Kao donor želim da mi se omogući kreiranje novog paketa sa stavkama ||| 
 Kao donor želim da mi se omogući prikaz svih paketa koje sam donirao |||  
 Kao donor želim da mi se omogući bilježenje preuzimanja paketa od strane volonter |||  
 Kao donor želim da mi se omogući pregled stavki (detalja) pojedinog paketa |||  
+Kao potrebiti korisnik želim vidjeti sve pakete raspoložive za preuzimanje |||  
 Kao potrebiti korisnik želim vidjeti detalje pojedinog paketa za preuzimanje |||  
- |||  
- |||  
- |||  
- |||   
+Kao potrebiti korisnik želim da mi se omogući odabir vlastitog prijevoza hrane ukoliko mi nije potrebna dostava od strane volontera |||  
+Kao potrebiti korisnik želim da mi se omogući slanje hitnog signala |||  
+Kao potrebiti korisnik želim da mi se omogući potvrđivanje dospijeća paketa |||   
+Kao potrebiti korisnik želim pregled odabranih paketa. |||  
+Kao volonter želim da mi se omogući pregled raspoloživih paketa za preuzimanje |||  
+Kao volonter želim prikaz paketa sortirati prema mjestu |||  
+Kao volonter želim da mi se omogući pregled rute od mjesta preuzimanja do mjesta predaje paketa na mapi |||
+Kao volonter želim imati mogućnost pregleda detalja o pojedinom paketu |||  
+Kao volonter želim da mi se omogući pregled preuzetih paketa |||  
+Kao potrebiti korisnik želim modularnu implementaciju slanja push obavijesti donorima nakon slanja hitnog signala |||
+Kao donor želim da se modularno implementira i slanje push notifikacija volonterima i potrebitim korisnicima prilikom doniranja novog paketa |||  
+  
