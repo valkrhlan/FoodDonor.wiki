@@ -14,10 +14,12 @@ U sklopu aplikacije postoji nekoliko funkcionalnosti koje želimo implementirati
 
 #3. SKICE APLIKACIJE
 
-Pregled skica aplikacije je podijeljena prema vrstama korisnika, točnije prema donoru, volonteru i potrebitom korisniku (na slici se radi kraćega zapisa naziva samo korisnik). Skice predstavljaju put kojim korisnik može ići u aplikaciji, radi jednostavnosti prikaza, na skici su korišteni gumbovi koji prikazuju logičan slijed izmjene koraka u aplikaciji. Kako je ovo početni dizajn i ideja koji će se još mijenjati, zadržavamo pravo izmjene grafičkog dizajna kako bi se omogućilo bolje korisničko iskustvo i primijenili novi pristupi i pravila u oblikovanju.
+Pregled skica aplikacije je podijeljena prema vrstama korisnika, točnije prema donoru, volonteru i potrebitom korisniku (na slici se radi kraćega zapisa naziva samo korisnik). Skice predstavljaju put kojim korisnik može ići u aplikaciji, radi jednostavnosti prikaza, na skici su korišteni gumbovi koji prikazuju logičan slijed izmjene koraka u aplikaciji. Kako je ovo početni dizajn i ideja koji će se još mijenjati, zadržavamo pravo izmjene grafičkog dizajna kako bi se omogućilo bolje korisničko iskustvo i primijenili novi pristupi i pravila u oblikovanju. Neke od mogućih izmjena su uklanjanje nepotrebnih gumbova, prikaz svih paketa u listi te izdvajanje pojedinih aktivnosti u više manjih cjelina radi poboljšanja preglednosti (npr. izdvajanje prikaza rute do određene destinacije)
 
 ![Skice_zaslona](http://i.imgur.com/S9TjPVs.png)
 
+Slika 1. Prvobitna skica zaslona aplikacije
+([link sliku](http://imgur.com/S9TjPVs)
 #4. KORISNIČKE PRIČE
 
 
