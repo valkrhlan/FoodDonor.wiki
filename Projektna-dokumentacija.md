@@ -50,27 +50,29 @@ Korisničke priče volontera:
 
 Procjena napora za sprint backlog određuje se prema utrošenom broju sati za izvedbu pojedine korisničke priče. U tablici _1. Scrum backlog_ se nalazi popiš svih korisničkih priča sa prvobitnom procjenom napora i prioritetom. U tablici se nalazi i nova procjena vremena nakon sprinta. U novoj procjeni su prva četiri retka bila u sprintu te je procjena napravljena na temelju ukupnog vremena izrade, a ostatak je napravljen prema očekivanom trajanju.
 
- USER STORY | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
----|---|---|---
-Kao korisnik želim da se svi podatci spremaju u bazu podataka | 1| 1 | 3 
-Kao korisnik želim da mi se omogući prijava ||2|7                         
-Kao korisnik želim da mi se omogući registracija ||3|3                               
-Kao korisnik želim da mi se omogući odjava |||  
-Kao donor želim da mi se omogući kreiranje novog paketa sa stavkama ||| 
-Kao donor želim da mi se omogući prikaz svih paketa koje sam donirao |||  
-Kao donor želim da mi se omogući bilježenje preuzimanja paketa od strane volonter |||  
-Kao donor želim da mi se omogući pregled stavki (detalja) pojedinog paketa |||  
-Kao potrebiti korisnik želim vidjeti sve pakete raspoložive za preuzimanje |||  
-Kao potrebiti korisnik želim vidjeti detalje pojedinog paketa za preuzimanje |||  
-Kao potrebiti korisnik želim da mi se omogući odabir vlastitog prijevoza hrane ukoliko mi nije potrebna dostava od strane volontera |||  
-Kao potrebiti korisnik želim da mi se omogući slanje hitnog signala |||  
-Kao potrebiti korisnik želim da mi se omogući potvrđivanje dospijeća paketa |||   
-Kao potrebiti korisnik želim pregled odabranih paketa. |||  
-Kao volonter želim da mi se omogući pregled raspoloživih paketa za preuzimanje |||  
-Kao volonter želim prikaz paketa sortirati prema mjestu |||  
-Kao volonter želim da mi se omogući pregled rute od mjesta preuzimanja do mjesta predaje paketa na mapi |||
-Kao volonter želim imati mogućnost pregleda detalja o pojedinom paketu |||  
-Kao volonter želim da mi se omogući pregled preuzetih paketa |||  
-Kao potrebiti korisnik želim modularnu implementaciju slanja push obavijesti donorima nakon slanja hitnog signala |||
-Kao donor želim da se modularno implementira i slanje push notifikacija volonterima i potrebitim korisnicima prilikom doniranja novog paketa |||  
+ USER STORY | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
+---|---|---
+Kao korisnik želim da se svi podatci spremaju u bazu podataka | 4 | 3 
+Kao korisnik želim da mi se omogući prijava |17|24                      
+Kao korisnik želim da mi se omogući registracija |12|25                               
+Kao korisnik želim da mi se omogući odjava |1|1  
+Kao donor želim da mi se omogući kreiranje novog paketa sa stavkama |15| 25
+Kao donor želim da mi se omogući prikaz svih paketa koje sam donirao |10|10  
+Kao donor želim da mi se omogući bilježenje preuzimanja paketa od strane volonter |2|5  
+Kao donor želim da mi se omogući pregled stavki (detalja) pojedinog paketa |10|10  
+Kao potrebiti korisnik želim vidjeti sve pakete raspoložive za preuzimanje |4|5 
+Kao potrebiti korisnik želim vidjeti detalje pojedinog paketa za preuzimanje |5|5  
+Kao potrebiti korisnik želim da mi se omogući odabir vlastitog prijevoza hrane ukoliko mi nije potrebna dostava od strane volontera |5|8  
+Kao potrebiti korisnik želim da mi se omogući slanje hitnog signala |5|5  
+Kao potrebiti korisnik želim da mi se omogući potvrđivanje dospijeća paketa |13|10   
+Kao potrebiti korisnik želim pregled odabranih paketa. |3|3
+Kao volonter želim da mi se omogući odabir paketa za prijevoz|3|5 
+Kao volonter želim da mi se omogući pregled raspoloživih paketa za preuzimanje |3|3  
+Kao volonter želim prikaz paketa sortirati prema mjestu |10|15  
+Kao volonter želim da mi se omogući pregled rute od mjesta preuzimanja do mjesta predaje paketa na mapi |15|20
+Kao volonter želim imati mogućnost pregleda detalja o pojedinom paketu |3|3  
+Kao volonter želim da mi se omogući pregled preuzetih paketa |3|3  
+Kao potrebiti korisnik želim modularnu implementaciju slanja push obavijesti donorima nakon slanja hitnog signala |15|25
+Kao donor želim da se modularno implementira i slanje push notifikacija volonterima i potrebitim korisnicima prilikom doniranja novog paketa |15|25  
   
+## 4.2. Sprint 1
