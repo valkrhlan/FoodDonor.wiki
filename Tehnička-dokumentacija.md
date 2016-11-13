@@ -45,3 +45,9 @@ Korisničke priče volontera:
 
 # SCRUM
 
+|           USER STORY                             | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
+|-------------------------------------------------:|----------:|-----------------------:|------------------------------:|
+|Kao korisnik želim da se svi podatci spremaju u   |         1 |                      3 |                               |
+|bazu podataka                                     |           |                        |                               |
+|-------------------------------------------------:|----------:|-----------------------:|------------------------------:|
+
