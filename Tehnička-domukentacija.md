@@ -9,8 +9,8 @@ Tablica paket ima prema tablici stavka vezu n-n te se za prikaz svih stavki hran
 Slika 1. ERA model baze podataka
 
 #2. Web servis
-     Kako našu aplikaciju istovremeno može koristiti više korisnika koji trebaju podatke iz zajedničke baze napravljen je PHP web servis. Pripadni web servis je RESTfull tipa te se za dohvaćanje ili manipulaciju podataka treba organizirati određena struktura URL-a. Link na github repozitorij web servisa je: https://github.com/valkrhlan/FoodDonorWebservice
-    Kao nepromjenjivi dio tj. baseUrl u aplikaciji korišten je url: https://air-web-service.000webhostapp.com/webservice/ . Za prvu fazu su implementirane četiri metode, a njihov naziv, HTTP metodu i url možete vidjeti u tablici 1. Metode web _servisa_. Pristupni url se kreira tako da _baseUrl_-u dodamo url metode.
+Kako našu aplikaciju istovremeno može koristiti više korisnika koji trebaju podatke iz zajedničke baze napravljen je PHP web servis. Pripadni web servis je RESTfull tipa te se za dohvaćanje ili manipulaciju podataka treba organizirati određena struktura URL-a. Link na github repozitorij web servisa je: https://github.com/valkrhlan/FoodDonorWebservice
+Kao nepromjenjivi dio tj. baseUrl u aplikaciji korišten je url: https://air-web-service.000webhostapp.com/webservice/ . Za prvu fazu su implementirane četiri metode, a njihov naziv, HTTP metodu i url možete vidjeti u tablici 1. Metode web _servisa_. Pristupni url se kreira tako da _baseUrl_-u dodamo url metode.
 
 WS METODA | HTTP METODA | URL
 ---|---|---
@@ -18,6 +18,32 @@ Dohvati sve gradove | GET | gradovi/all
 Prijava | GET | prijava/{email}/{lozinka}/
 Registracija volontera | GET | registracija/{metoda}/{email}/{lozinka}/{oib}/{grad}/{adresa}/{kontakt}/{ime}/{prezime}/
 Registracija volontera | GET | registracijaOstali/{metoda}/{email}/{lozinka}/{oib}/{grad}/{adresa}/{kontakt}/{naziv}/{tip}/
+Tablica 1. Metode web servisa
 
+Svaka funkcija vraća odgovor JSON formata. Glavni atributi u odgovoru su status, nbResults, message i dana. Pri čemu status označava uspješno ili uspješno dohvaćanje podataka sa web servisa, a prikazuju i  ispravnost ili neispravnost pri izmjeni ili dodavanju podataka u bazu. Strukturu odgovora i moguće vrijednosti koje može poprimiti možemo vidjeti u tablici _2. Struktura odgovora pri metodi za ispis svih gradova_, tablici  _3. Struktura odgovora pri metodi za prijavu_ i tablici _4.Struktura odgovora pri metodama za registraciju_ nam pokazuje sve moguće vrijednosti odgovora prilikom dohvaćanja svih gradova iz baze.
 
+RESPONSE | Nema gradova u bazi |Dohvaćeni su gradovi
+---|---|---
+status| OK |  OK
+nbResults| 0 | Broj dohvaćenih gradova
+message|„Nema ni jednog grada u bazi!“ | „Pronađeni su gradovi“
+data| Niz pbr = -1 i naziv =““ |Niz svih gradova sa vrijednostima pbr i naziv u JSON formatu 
+Tablica 2. Struktura odgovora pri metodi za ispis svih gradova
 
+Svi mogući odgovori prilikom metode za prijavu vidljivi su u tablici _3. Za registraciju postoje dvije funkcije, jedna omogućava registraciju volontera, tj. fizičkih osoba, a druga omogućava registraciju donora i potrebitih koji su pravne osobe. Obje  funkcije za registraciju vraćaju odgovor iste strukture,pa su zajedno obuhvaćene u tablici _4.Struktura odgovora pri metodama za registraciju_
+
+RESPONSE | Uspješna prijava | Neuspješna prijava (krivi uneseni podatci) | Neuspješna prijava (nedostupna baza podataka)
+---|---|---|---
+status| OK | NOT OK | NOT OK
+nbResults|Tip korisnika ( 1 – „donor“, 2 – „volonter“ i 3 –„ potrebiti“)| 0 | 0
+message|„ Uspješna prijava“|tekst greški|" Došlo je do problema na web servisu.“
+data|Niz prijava = „OK“ |Niz kojem je prijava = „error“|Niz kojem je prijava = ''error''
+Tablica 3. Struktura odgovora pri metodi za prijavu
+
+RESPONSE | Uspješna registracija| Neuspješna registracija
+---|---|---
+status| OK | NOT OK 
+nbResults| 0 | 0
+message|„ Uspješna registracija“|tekst greški|
+data|Niz reg = „OK“ |Niz kojem je reg= „error“
+Tablica 4. Struktura odgovora pri metodi za registraciju
