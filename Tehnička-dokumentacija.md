@@ -12,7 +12,7 @@ U sklopu aplikacije postoji nekoliko funkcionalnosti koje želimo implementirati
 -	Povratne informacije na temelju provjere količine pristigle i  poslane hrane. Korisnik po završetku isporuke „označuje“ donaciju dostavljenom, te obrascu  napiše jesu li podaci u pošiljci hrane (pisane od strane donora) vjerodostojni.
 -	Obavještavanje korisnika o promjenama na sustavu. Implementacija ima dva modularne izvedbe. Prva podrazumijeva slanje push notifikacija donorima nakon što netko objavi da hitno treba hranu, a notifikacije se šalju volonterima i potrebitim korisnicima kada netko od donora ponudi paket. Druga implementacija će omogućiti  istu funkcionalnosti, samo će u ovom slučaju biti implementirana pomoću mobilnog servisa koji se svakih nekoliko minuta spaja na server i traži novost, te prikazuje obavijest korisnicima.
 
-# KORISNIČKE PRIČE
+#3. KORISNIČKE PRIČE
 
 
 Kako u razvoju naše aplikacije koristimo Scrum, odlučili smo funkcionalnosti detaljizirati na temelju korisničkih priča. U aplikaciji postoje tri tipa korisnika, a neki od dijelova su apstraktni za sve korisnike, odlučili smo korisničke priče podijeliti u 4 dijela. Dijelovi se redom nazivaju: Korisnik, Donor, Potrebiti i Volonter, pri čemu Korisnik označava apstrakciju ostala tri tipa.
@@ -43,12 +43,13 @@ Korisničke priče volontera:
 -	Kao volonter želim da mi se omogući pregled rute od mjesta preuzimanja do mjesta predaje paketa na mapi.
 -	Kao volonter želim imati mogućnost pregleda detalja o pojedinom paketu.
 
-# SCRUM
+#4. SCRUM
 
-## SPRINT BACKLOG
+##4.1. SPRINT BACKLOG
 
 
 Procjena napora za sprint backlog određuje se prema utrošenom broju sati za izvedbu pojedine korisničke priče. U tablici _1. Scrum backlog_ se nalazi popiš svih korisničkih priča sa prvobitnom procjenom napora i prioritetom. U tablici se nalazi i nova procjena vremena nakon sprinta. U novoj procjeni su prva četiri retka bila u sprintu te je procjena napravljena na temelju ukupnog vremena izrade, a ostatak je napravljen prema očekivanom trajanju.
+
  USER STORY | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
 ---|---|---|---
 Kao korisnik želim da se svi podatci spremaju u bazu podataka | 1| 1 | 3 
