@@ -45,9 +45,18 @@ Korisničke priče volontera:
 
 # SCRUM
 
-|           USER STORY                             | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
-|-------------------------------------------------:|----------:|-----------------------:|------------------------------:|
-|Kao korisnik želim da se svi podatci spremaju u   |         1 |                      3 |                               |
-|bazu podataka                                     |           |                        |                               |
-|-------------------------------------------------:|----------:|-----------------------:|------------------------------:|
-
+ USER STORY | PRIORITET | POČETNA PROCJENA NAPORA| PROCJENA NAPORA NAKON SPRINT 1|
+---|---|---|---
+Kao korisnik želim da se svi podatci spremaju u bazu podataka | 1| 1 | 3 
+Kao korisnik želim da mi se omogući prijava ||2|7                         
+Kao korisnik želim da mi se omogući registracija ||3|3                               
+Kao korisnik želim da mi se omogući odjava |||  
+Kao donoru želim da mi se omogući kreiranje novog paketa sa stavkama ||| 
+Kao donor želim da mi se omogući prikaz svih paketa koje sam donirao |||  
+Kao donor želim da mi se omogući bilježenje preuzimanja paketa od strane volonter |||  
+Kao donor želim da mi se omogući pregled stavki (detalja) pojedinog paketa |||  
+Kao potrebiti korisnik želim vidjeti detalje pojedinog paketa za preuzimanje |||  
+ |||  
+ |||  
+ |||  
+ |||   
